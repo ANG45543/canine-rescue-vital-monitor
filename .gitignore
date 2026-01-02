@@ -1,0 +1,11 @@
+# Arduino
+*.bin
+*.hex
+*.elf
+
+# Mac
+.DS_Store
+
+# VSCode
+.vscode/
+
