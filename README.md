@@ -64,3 +64,4 @@ Proyecto académico / experimental con enfoque en:
 Ingeniería / Desarrollo de Software  
 IoT · Backend · Frontend · PostgreSQL
 
+# canine-rescue-vital-monitor
